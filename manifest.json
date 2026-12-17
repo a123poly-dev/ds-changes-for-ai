@@ -1,0 +1,19 @@
+{
+  "name": "DS Changes",
+  "id": "1710415672565898001",
+  "api": "1.0.0",
+  "widgetApi": "1.0.0",
+  "main": "dist/code.js",
+  "editorType": ["figma"],
+  "containsWidget": true,
+  "documentAccess": "dynamic-page",
+  "permissions": ["currentuser"],
+  "networkAccess": {
+    "allowedDomains": [
+      "https://*.figma.com",
+      "https://*.gravatar.com",
+      "https://*.googleusercontent.com"
+    ],
+    "reasoning": "Shows the avatar of the person who last edited the marks."
+  }
+}
